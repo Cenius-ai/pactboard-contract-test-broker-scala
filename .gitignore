@@ -1,0 +1,13 @@
+target/
+project/target/
+project/project/
+.bsp/
+.metals/
+.bloop/
+data/
+*.db
+*.mv.db
+*.trace.db
+.env
+node_modules/
+.cenius/
