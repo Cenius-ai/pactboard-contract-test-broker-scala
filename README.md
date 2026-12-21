@@ -33,7 +33,7 @@ See [`INSTALL.md`](INSTALL.md) for full setup and usage instructions.
 
 ## Architecture
 
-Scala project, delivered as a complete runnable codebase (69 files). Top-level layout: `project/`, `src/`. One command (`./install.sh`) covers dependency setup and demo-data seeding. Full setup details: [`INSTALL.md`](INSTALL.md).
+Scala project, delivered as a complete runnable codebase (57 files). Top-level layout: `project/`, `src/`. One command (`./install.sh`) covers dependency setup and demo-data seeding. Full setup details: [`INSTALL.md`](INSTALL.md).
 
 ## Features
 
